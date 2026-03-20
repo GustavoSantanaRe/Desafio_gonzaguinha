@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> O que é a Vida</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body {
+    background: linear-gradient(to right, #f8f9fa, #e3f2fd);
+    color: #333;
+    font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.navbar-brand {
+    color: #333 !important;
+}
+
+/* HERO */
+.hero {
+    background: url("arvore da vida.webp") center/cover no-repeat;
+    height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(255,255,255,0.7);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #222;
+}
+
+.hero p {
+    color: #444;
+}
+
+/* BOTÃO */
+.btn-main {
+    background: linear-gradient(90deg, #4facfe, #00f2fe);
+    border: none;
+    color: white;
+    font-weight: bold;
+    padding: 12px 25px;
+    border-radius: 30px;
+}
+
+/* CARDS */
+.card {
+    background: white;
+    border: none;
+    border-radius: 15px;
+    color: #333;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* SEÇÃO */
+.section {
+    padding: 60px 0;
+}
+
+/* IMAGEM */
+.img-custom {
+    border-radius: 15px;
+}
+
+/* FOOTER */
+footer {
+    background: #f1f1f1;
+    color: #333;
+}
+</style>
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="container">
+        <a class="navbar-brand fw-bold">✨ O que é a vida?</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>O que é a vida?</h1>
+        <p>"É a vida, é bonita e é bonita"</p>
+        <button class="btn btn-main mt-3" onclick="scrollToContent()">Descobrir</button>
+    </div>
+</section>
+
+<!-- CONTEÚDO -->
+<div class="container section" id="conteudo">
+
+    <div class="row align-items-center mb-5">
+        <div class="col-md-6">
+            <h2> Reflexão</h2>
+            <p>
+                Eu fico com a pureza da resposta das crianças...
+                É a vida, é bonita e é bonita.
+            </p>
+        </div>
+        <div class="col-md-6">
+            <img src="arvore da vida.webp" class="img-fluid img-custom">
+        </div>
+    </div>
+
+    <!-- CARDS -->
+    <div class="row text-center">
+
+        <div class="col-md-4 mb-4">
+            <div class="card p-4">
+                <h5> Ser feliz</h5>
+                <p>Viver e não ter a vergonha de ser feliz.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+            <div class="card p-4">
+                <h5> Aprender</h5>
+                <p>A beleza de ser um eterno aprendiz.</p>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+            <div class="card p-4">
+                <h5> A vida</h5>
+                <p>Ela é alegria ou lamento?</p>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- INSPIRAÇÃO -->
+<div class="container section text-center">
+
+    <h2>Inspiração</h2>
+
+    <img src="gonzaga gonzaguinha.jpg" class="img-fluid img-custom mb-3" style="max-width:400px;">
+
+    <p>
+        Essa música nos faz refletir sobre o verdadeiro sentido da vida.
+    </p>
+
+</div>
+
+<!-- CTA -->
+<div class="container text-center section">
+    <h2> Descubra sua própria resposta</h2>
+    <button class="btn btn-main mt-3" onclick="mostrarTexto()">Clique aqui</button>
+    <p id="texto" class="mt-3"></p>
+</div>
+
+<!-- FOOTER -->
+<footer class="text-center p-3">
+    © 2025 Reflexão sobre a vida 
+</footer>
+
+<script>
+function mostrarTexto() {
+    document.getElementById("texto").innerHTML =
+    "A vida é bonita, é bonita e é bonita! ";
+}
+
+function scrollToContent() {
+    document.getElementById("conteudo").scrollIntoView({ behavior: "smooth" });
+}
+</script>
+
+</body>
+</html>
